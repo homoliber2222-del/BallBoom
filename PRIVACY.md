@@ -38,7 +38,7 @@ We do not sell or share your personal information. The only third party that pro
 We may update this policy. The current version is always available on this page, with the date of the last update shown above.
 
 ## 9. Contact
-Questions about this policy: please open an issue at [github.com/homoliber2222-del/BallBoom/issues](https://github.com/homoliber2222-del/BallBoom/issues).
+Questions about this policy: email [goragamestudio@gmail.com](mailto:goragamestudio@gmail.com).
 
 ---
 
@@ -82,4 +82,4 @@ Questions about this policy: please open an issue at [github.com/homoliber2222-d
 Ми можемо оновлювати цю політику. Чинна версія завжди доступна на цій сторінці, вгорі вказано дату останнього оновлення.
 
 ## 9. Контакти
-Питання щодо цієї політики: створіть issue на [github.com/homoliber2222-del/BallBoom/issues](https://github.com/homoliber2222-del/BallBoom/issues).
+Питання щодо цієї політики: пишіть на [goragamestudio@gmail.com](mailto:goragamestudio@gmail.com).
